@@ -1,18 +1,10 @@
-pipeline {
-    agent any {
-        stages {
-            stage('checkout'){
-                steps{
-                    echo 'code checked'
-                }
-            }
-            stage('build'){
-                steps{
-                    echo 'building'
-                sh 'mkdir -p output && echo "build" > output/app-build.txt'
-
-                }
-            
+ppipeline {
+    agent { label 'agent1' }
+ 
+    stages {
+        stage('Test') {
+            steps {
+                echo 'Running on agent1'
             }
         }
     }
