@@ -1,10 +1,10 @@
-ppipeline {
-    agent { label 'agent1' }
- 
+pipeline {
+    agent any
+
     stages {
-        stage('Test') {
+        stage('Hello') {
             steps {
-                echo 'Running on agent1'
+                echo 'Hello World'
             }
         }
     }
